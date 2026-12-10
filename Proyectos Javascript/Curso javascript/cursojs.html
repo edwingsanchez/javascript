@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Curso</title>
+</head>
+<body>
+    
+    <button id="boton">Mi boton</button>
+    <h1 id="titulo">Mi titulo Genial</h1>
+
+    <script>
+       const boton = document.getElementById('boton');
+       const titulo = document.getElementById('titulo');
+
+       if (boton) {
+        boton.addEventListener("click", function () {
+            alert("Boton presionado");
+            if (titulo) {
+                titulo.style.color = "red";
+                titulo.style.fontSize = "50px";
+            }
+        });
+       }
+    </script>
+</body>
+</html>
